@@ -1,5 +1,5 @@
 /* ============================================================
-   BOARDWALK CLAY ORGANIZATION — FOREST CINEMATIC EDITION (v3)
+   BOARDWALK CLAY ORGANIZATION — FOREST CINEMATIC EDITION (v4)
    ============================================================ */
 
 /* GOOGLE FONTS */
@@ -17,7 +17,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Smooth fade for all pages */
 * {
     transition: 0.25s ease;
 }
@@ -33,14 +32,12 @@ body.index-page {
     background-attachment: scroll;
 }
 
-/* Desktop parallax */
 @media (min-width: 900px) {
     body.index-page {
         background-attachment: fixed;
     }
 }
 
-/* Mobile override */
 @supports (-webkit-touch-callout: none) {
     body.index-page {
         background-attachment: scroll !important;
@@ -105,7 +102,9 @@ header::after {
     z-index: 25;
 }
 
-/* Slide-out mobile menu */
+/* ============================================================
+   MOBILE SLIDE MENU
+   ============================================================ */
 .mobile-menu {
     position: fixed;
     top: 0;
@@ -162,7 +161,6 @@ nav a:hover {
     text-shadow: 0 0 6px #2fa02f;
 }
 
-/* Desktop nav */
 @media (min-width: 900px) {
     nav {
         display: flex !important;
@@ -175,28 +173,28 @@ nav a:hover {
 }
 
 /* ============================================================
-   CATEGORY BUTTONS (DROPDOWNS)
+   CATEGORY BUTTONS — FIXED (NO MORE YELLOW)
    ============================================================ */
 .category {
-    background: rgba(255, 230, 0, 0.85); /* clean yellow */
-    color: #000;
+    background: linear-gradient(145deg, #2f4d2f, #1e351e);
+    color: #e8ffe8;
     padding: 24px;
     margin: 28px;
     border-radius: 20px;
     cursor: pointer;
     font-size: 26px;
     font-weight: 700;
-    border: 2px solid rgba(0,0,0,0.25);
-    box-shadow: 0 0 14px rgba(255,255,0,0.25);
+    border: 2px solid rgba(0,255,0,0.25);
+    box-shadow: 0 0 14px rgba(0,255,0,0.25);
 }
 
 .category:hover {
-    background: rgba(255, 240, 80, 0.95);
+    background: linear-gradient(145deg, #3a6a3a, #244a24);
     transform: scale(1.03);
 }
 
 /* ============================================================
-   CONTENT BOXES
+   CONTENT BOXES — BROWN TRANSPARENT
    ============================================================ */
 .content-box,
 .hidden-content {
@@ -219,10 +217,10 @@ nav a:hover {
 }
 
 /* ============================================================
-   BUTTONS
+   BUTTONS — BRIGHTER FOR INDEX + ALL PAGES
    ============================================================ */
 button {
-    background: linear-gradient(145deg, #2fa02f, #145214);
+    background: linear-gradient(145deg, #3fcf3f, #1c7f1c);
     border: none;
     padding: 16px 26px;
     border-radius: 14px;
@@ -234,8 +232,8 @@ button {
 }
 
 button:hover {
-    background: #3fcf3f;
-    box-shadow: 0 0 18px rgba(0,255,0,0.35);
+    background: #4fff4f;
+    box-shadow: 0 0 18px rgba(0,255,0,0.45);
     transform: scale(1.05);
 }
 
