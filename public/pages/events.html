@@ -16,7 +16,10 @@
 
     <!-- Correct paths -->
     <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/config.js" defer></script>
+    <script src="/js/api.js" defer></script>
     <script src="/js/main.js" defer></script>
+    <script src="/js/public-calendar.js" defer></script>
 
     <style>
         body {
@@ -84,6 +87,11 @@
 </nav>
 
 <h1 style="text-align:center; margin-top:40px;">Upcoming Events</h1>
+
+<section class="panel">
+    <h2>Calendar</h2>
+    <div id="calendar">Loading…</div>
+</section>
 
 <!-- CATEGORY BUTTONS -->
 <div class="category" data-target="cleanup-day">🧹 Neighborhood Cleanup Day</div>
@@ -161,8 +169,8 @@
     <div class="popup-content">
         <h2>Sign Up for Cleanup Day</h2>
         <p>Send us your name and availability.</p>
-        <button onclick="window.location.href='mailto:boardwalkorganization@gmail.com?subject=Cleanup%20Day%20Volunteer&body=Name:%0D%0AAvailability:%0D%0A'">
-            Open Email
+        <button onclick="location.href='/pages/join.html?type=volunteer&interest=Cleanup%20Day'">
+            Sign Up
         </button>
         <br><br>
         <button class="close-popup">Close</button>
@@ -173,8 +181,8 @@
     <div class="popup-content">
         <h2>Sign Up for Tree Work Day</h2>
         <p>Send us your name and experience level.</p>
-        <button onclick="window.location.href='mailto:boardwalkorganization@gmail.com?subject=Tree%20Work%20Volunteer&body=Name:%0D%0AExperience:%0D%0AAvailability:'">
-            Open Email
+        <button onclick="location.href='/pages/join.html?type=volunteer&interest=Tree%20Work%20Day'">
+            Sign Up
         </button>
         <br><br>
         <button class="close-popup">Close</button>
@@ -185,8 +193,8 @@
     <div class="popup-content">
         <h2>Youth Workshop Sign-Up</h2>
         <p>Send us your youth’s name and age.</p>
-        <button onclick="window.location.href='mailto:boardwalkorganization@gmail.com?subject=Youth%20Workshop%20Sign-Up&body=Youth%20Name:%0D%0AAge:%0D%0AParent/Guardian%20Name:%0D%0A'">
-            Open Email
+        <button onclick="location.href='/pages/join.html?type=mentee&interest=Youth%20Workshop'">
+            Sign Up
         </button>
         <br><br>
         <button class="close-popup">Close</button>

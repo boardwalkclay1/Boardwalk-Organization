@@ -156,22 +156,5 @@
   <p>Sponsorships are a direct way to invest in youth, community, and real change.</p>
 </div>
 
-<script>
-  const burger = document.getElementById("burger-btn");
-  const menu = document.getElementById("mobile-menu");
-  burger.addEventListener("click", () => menu.classList.toggle("open"));
-  document.querySelectorAll("#mobile-menu a").forEach(link => {
-    link.addEventListener("click", () => menu.classList.remove("open"));
-  });
-
-  document.querySelectorAll('.category').forEach(cat => {
-    cat.addEventListener('click', () => {
-      const target = document.getElementById(cat.dataset.target);
-      if (!target) return;
-      target.style.display = target.style.display === 'block' ? 'none' : 'block';
-    });
-  });
-</script>
-
 </body>
 </html>
