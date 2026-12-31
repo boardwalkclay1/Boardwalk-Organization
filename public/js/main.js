@@ -6,10 +6,39 @@ document.addEventListener("DOMContentLoaded", () => {
     const burger = document.querySelector(".burger");
     const nav = document.querySelector("nav");
 
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    // Added here so every page's menu gets them
+    [nav, mobileMenu].filter(Boolean).forEach(menu => {
+        [["Get Involved", "/pages/join.html"], ["Log In", "/pages/login.html"]].forEach(([label, href]) => {
+            const link = document.createElement("a");
+            link.href = href;
+            link.textContent = label;
+            menu.appendChild(link);
+        });
+    });
+
     if (burger) {
         burger.addEventListener("click", () => {
-            nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+            if (mobileMenu) {
+                mobileMenu.classList.toggle("open");
+            } else {
+                nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+            }
         });
+    }
+
+    // ===============================
+    // GIVEBUTTER DONATE BUTTON
+    // ===============================
+    const donate = document.getElementById("givebutter-link");
+    if (donate) {
+        const url = window.BCO_CONFIG?.GIVEBUTTER_URL;
+        if (url) {
+            donate.disabled = false;
+            donate.textContent = "Donate with Givebutter";
+            donate.addEventListener("click", () => { location.href = url; });
+        }
     }
 
     // ===============================
@@ -20,6 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const targetId = button.getAttribute("data-target");
             const box = document.getElementById(targetId);
+            if (!box) return;
 
             // Close all other dropdowns
             document.querySelectorAll(".hidden-content").forEach(section => {

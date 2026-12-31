@@ -180,41 +180,14 @@
 <div id="youth-join-popup" class="popup">
   <div class="popup-content">
     <h2>Request Youth Enrollment</h2>
-    <p>Send us an email with basic info and we’ll follow up with next steps.</p>
-    <button onclick="window.location.href='mailto:boardwalkclay1@gmail.com?subject=Youth%20Training%20Enrollment%20Request&body=Youth%20Name:%0D%0AAge:%0D%0AParent/Guardian%20Name:%0D%0AContact%20Phone:%0D%0AWhy%20you%20are%20interested:'">
-      Open Email to Request Enrollment
+    <p>Fill out a short form and we’ll follow up with next steps.</p>
+    <button onclick="location.href='/pages/join.html?type=mentee'">
+      Request Enrollment
     </button>
     <br><br>
     <button class="close-popup">Close</button>
   </div>
 </div>
-
-<script>
-  const burger = document.getElementById("burger-btn");
-  const menu = document.getElementById("mobile-menu");
-  burger.addEventListener("click", () => menu.classList.toggle("open"));
-  document.querySelectorAll("#mobile-menu a").forEach(link => {
-    link.addEventListener("click", () => menu.classList.remove("open"));
-  });
-
-  document.querySelectorAll('.category').forEach(cat => {
-    cat.addEventListener('click', () => {
-      const target = document.getElementById(cat.dataset.target);
-      if (!target) return;
-      target.style.display = target.style.display === 'block' ? 'none' : 'block';
-    });
-  });
-  document.querySelectorAll('[data-popup]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.getElementById(btn.dataset.popup).style.display = 'flex';
-    });
-  });
-  document.querySelectorAll('.close-popup').forEach(btn => {
-    btn.addEventListener('click', () => {
-      btn.closest('.popup').style.display = 'none';
-    });
-  });
-</script>
 
 </body>
 </html>

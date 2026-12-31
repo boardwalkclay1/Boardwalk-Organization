@@ -12,6 +12,7 @@
   <meta property="og:type" content="website">
 
   <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/config.js" defer></script>
   <script src="/js/main.js" defer></script>
 
   <style>
@@ -30,9 +31,6 @@
     .donate-box {
       text-align: center;
       margin: 20px auto;
-    }
-    .paypal-btn {
-      margin-top: 20px;
     }
   </style>
 </head>
@@ -139,36 +137,22 @@
 <div class="category" data-target="donate-how">🍂 How Your Donation Works</div>
 <div id="donate-how" class="content-box">
   <p>
-    We use a single PayPal QR code and donation button.  
-    After you donate, our system organizes your donation on our end.
+    We accept donations securely through Givebutter.
   </p>
 
   <h4>Here’s what happens:</h4>
   <ol>
-    <li>You donate using PayPal (QR or button)</li>
-    <li>PayPal returns you to our success page</li>
-    <li>Our system logs your donation</li>
-    <li>We categorize it (youth, mentor, community, etc.)</li>
+    <li>Click the donate button</li>
+    <li>Choose your amount on Givebutter</li>
     <li>You receive a confirmation</li>
   </ol>
-
-  <p>
-    This keeps everything clean, secure, and organized — without needing multiple PayPal accounts.
-  </p>
 </div>
 
 <!-- CATEGORY: DONATE NOW -->
 <div class="category" data-target="donate-now">💚 Donate Now</div>
 <div id="donate-now" class="content-box donate-box">
-  <p>Scan the QR code or click the button below to donate.</p>
-
-  <!-- QR Placeholder -->
-  <img src="/images/paypal-qr-placeholder.png" alt="PayPal QR Code" style="width:200px; border-radius:12px; margin-top:10px;">
-
-  <!-- PayPal Button Placeholder -->
-  <div class="paypal-btn">
-    <button onclick="location.href='https://www.paypal.com/donate'">Donate with PayPal</button>
-  </div>
+  <p>Click the button below to donate.</p>
+  <button id="givebutter-link" disabled>Online donations coming soon</button>
 </div>
 
 <!-- CATEGORY: TAX INFO -->
@@ -183,23 +167,6 @@
     Receipts are available upon request.
   </p>
 </div>
-
-<script>
-  const burger = document.getElementById("burger-btn");
-  const menu = document.getElementById("mobile-menu");
-  burger.addEventListener("click", () => menu.classList.toggle("open"));
-  document.querySelectorAll("#mobile-menu a").forEach(link => {
-    link.addEventListener("click", () => menu.classList.remove("open"));
-  });
-
-  document.querySelectorAll('.category').forEach(cat => {
-    cat.addEventListener('click', () => {
-      const target = document.getElementById(cat.dataset.target);
-      if (!target) return;
-      target.style.display = target.style.display === 'block' ? 'none' : 'block';
-    });
-  });
-</script>
 
 </body>
 </html>

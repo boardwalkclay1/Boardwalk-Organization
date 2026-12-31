@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Get Involved | Boardwalk Clay Organization</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/images/bco-logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/config.js" defer></script>
+  <script src="/js/api.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/join.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="/images/bco-logo.png" class="logo-img" alt="Boardwalk Clay Logo">
+    Boardwalk Clay Organization
+  </div>
+  <div class="burger">☰</div>
+</header>
+
+<nav>
+  <a href="/index.html">Home</a>
+  <a href="/pages/community.html">Community Service</a>
+  <a href="/pages/sponsorships.html">Sponsorships</a>
+  <a href="/pages/youth.html">Youth Training</a>
+  <a href="/pages/mentors.html">Mentors</a>
+  <a href="/pages/events.html">Events</a>
+  <a href="/pages/donate.html">Donate</a>
+  <a href="/pages/contact.html">Contact</a>
+</nav>
+
+<main class="panel">
+  <h1>Get Involved</h1>
+  <form id="join-form" class="form">
+    <label>I want to
+      <select name="type">
+        <option value="volunteer">Volunteer</option>
+        <option value="mentor">Become a mentor</option>
+        <option value="mentee">Join as a mentee</option>
+      </select>
+    </label>
+    <label>Name <input name="name" required maxlength="200" autocomplete="name"></label>
+    <label>Email <input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+    <label>Phone <input name="phone" type="tel" maxlength="40" autocomplete="tel"></label>
+    <label>Age <input name="age" type="number" required min="5" max="120"></label>
+
+    <fieldset id="guardian" hidden disabled>
+      <legend>Parent or guardian (required under 18)</legend>
+      <label>Guardian name <input name="guardianName" required maxlength="200"></label>
+      <label>Guardian email <input name="guardianEmail" type="email" required maxlength="200"></label>
+      <label class="check"><input name="guardianConsent" type="checkbox" required> I am the parent or guardian and I consent to this sign-up.</label>
+    </fieldset>
+
+    <label>Availability <input name="availability" maxlength="500"></label>
+    <label>Experience <textarea name="experience" rows="3" maxlength="2000"></textarea></label>
+    <label>Anything else? <textarea name="message" rows="3" maxlength="2000"></textarea></label>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Send Sign-Up</button>
+    <p id="status" role="status"></p>
+  </form>
+</main>
+
+</body>
+</html>

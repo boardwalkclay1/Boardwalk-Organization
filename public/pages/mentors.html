@@ -94,7 +94,7 @@
 </nav>
 
 <div class="mentor-header-right">
-  <img src="/images/chainsaw.png" alt="Mentor Photo" class="mentor-photo">
+  <img src="/images/bco-logo.png" alt="Mentor Photo" class="mentor-photo">
   <div class="mentor-name-tag">Lead Mentor</div>
 </div>
 
@@ -207,41 +207,14 @@
 <div id="mentor-join-popup" class="popup">
   <div class="popup-content">
     <h2>Apply to Be a Mentor</h2>
-    <p>Send us an email with your background and why you want to mentor youth.</p>
-    <button onclick="window.location.href='mailto:boardwalkclay1@gmail.com?subject=Mentor%20Application&body=Name:%0D%0AExperience:%0D%0AWhy%20I%20want%20to%20mentor:%0D%0AAvailability:'">
-      Open Email to Apply
+    <p>Tell us your background and why you want to mentor youth.</p>
+    <button onclick="location.href='/pages/join.html?type=mentor'">
+      Fill Out Mentor Application
     </button>
     <br><br>
     <button class="close-popup">Close</button>
   </div>
 </div>
-
-<script>
-  const burger = document.getElementById("burger-btn");
-  const menu = document.getElementById("mobile-menu");
-  burger.addEventListener("click", () => menu.classList.toggle("open"));
-  document.querySelectorAll("#mobile-menu a").forEach(link => {
-    link.addEventListener("click", () => menu.classList.remove("open"));
-  });
-
-  document.querySelectorAll('.category').forEach(cat => {
-    cat.addEventListener('click', () => {
-      const target = document.getElementById(cat.dataset.target);
-      if (!target) return;
-      target.style.display = target.style.display === 'block' ? 'none' : 'block';
-    });
-  });
-  document.querySelectorAll('[data-popup]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.getElementById(btn.dataset.popup).style.display = 'flex';
-    });
-  });
-  document.querySelectorAll('.close-popup').forEach(btn => {
-    btn.addEventListener('click', () => {
-      btn.closest('.popup').style.display = 'none';
-    });
-  });
-</script>
 
 </body>
 </html>
