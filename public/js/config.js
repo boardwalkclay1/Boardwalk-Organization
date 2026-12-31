@@ -2,8 +2,6 @@
 window.BCO_CONFIG = {
   GIVEBUTTER_URL: "",
 
-  // Backend address. Local testing uses the same server that serves the page.
-  API_BASE: ["localhost", "127.0.0.1"].includes(location.hostname)
-    ? ""
-    : "https://boardwalk-organization-production.up.railway.app"
+  // Empty: the API is served from the same Cloudflare Pages site
+  API_BASE: ""
 };
